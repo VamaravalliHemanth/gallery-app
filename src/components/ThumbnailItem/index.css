@@ -1,0 +1,10 @@
+/* Write your code here. */
+.main-image-container img {
+  height: 500px;
+  width: 600px;
+  border-radius: 14px;
+  overflow: hidden;
+}
+li{
+  list-style-type: none;
+}

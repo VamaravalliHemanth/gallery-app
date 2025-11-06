@@ -1,0 +1,22 @@
+/* Write your code here. */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.image-container {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-right: 78px;
+}
+li img {
+  cursor: pointer;
+}
+.para {
+  color: gray;
+}
+li {
+  list-style-type: none;
+}
